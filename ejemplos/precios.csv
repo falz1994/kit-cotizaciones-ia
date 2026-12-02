@@ -1,0 +1,3 @@
+producto_id,proveedor,precio,moneda,unidad,fecha,fuente,impuesto,evidencia
+cemento,Proveedor Ejemplo,12.50,USD,saco,2026-01-10,proforma,incluido,ejemplo ficticio
+bloque,Proveedor Ejemplo,0.80,USD,unidad,2026-01-10,mensaje,desconocido,ejemplo ficticio
